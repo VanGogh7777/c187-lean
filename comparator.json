@@ -1,0 +1,14 @@
+{
+  "challenge_module": "C187Challenge",
+  "solution_module": "C187Solution",
+  "theorem_names": [
+    "C187.Headline.theoremOne_additive_or_two_domains"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "enable_nanoda": true
+}

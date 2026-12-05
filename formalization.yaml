@@ -1,0 +1,47 @@
+version: v0.1
+project:
+  name: Exact weak-coupling fermion nodal classification
+  description: The exact additive or two-domain classification of the physical trapped fermion ground state near zero coupling.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+classification:
+  arxiv:
+  - math-ph
+  - math.AP
+  msc2020:
+  - 81Q10
+  - 35P05
+sources:
+- title: Exact fermion nodal classification and explicit weak-coupling intervals in a harmonic trap
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: CXS61-09a Pass B, 9 November 2026, Section 2, Theorem 1 and Eqs. (1)–(5).
+  note: Included adopted manuscript, paper/c187_cxs61-09a_pass_b.pdf.
+status:
+  scope: Theorem 1 on the physical labeled sector, with both coupling signs, the additive and nonadditive alternatives, and the exact zero-coupling count.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, Lake Comparator and NanoDa
+    prompting_notes: AI systems assisted manuscript development and authored Lean proofs under human direction.
+  notes: Mark Gladden directed the research and maintains the formalization as VanGogh7777.
+fidelity:
+  divergences: The additive proof counts nodal domains using signed longitudinal symmetry and nodal tiling. It uses the same physical quadratic form and hypotheses.
+review:
+  status: agent-reviewed
+  notes: An independent source-fidelity review confirmed the exact hypotheses, physical form and counts in the adopted manuscript.
+alignment:
+  statements:
+  - source: CXS61-09a Pass B, Section 2, Theorem 1, Eqs. (1)–(5).
+    lean: C187.Headline.theoremOne_additive_or_two_domains
+    module: C187Solution
+    status: proved
